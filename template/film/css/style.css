@@ -1,0 +1,153 @@
+/* 宣传片模板 · 版式
+ * 画布固定 1920×1080。所有尺寸都按这个画布写，不要用百分比做关键定位。
+ * 品牌色由 js/brand.js 注入为 CSS 变量，这里只引用变量，不写死颜色。
+ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--bg, #14100c);
+}
+
+#stage {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--bg, #14100c);
+  color: var(--primary, #e8dcc8);
+  font-family: var(--font-body, 'Noto Sans SC', sans-serif);
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.scene-photo { align-items: flex-start; justify-content: flex-end; }
+
+.scene-photo .photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scene-photo .shade {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 420px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
+}
+
+.scene-photo .caption {
+  position: relative;
+  padding: 0 96px 84px;
+}
+
+.scene .headline {
+  font-family: var(--font-display, 'Noto Serif SC', serif);
+  font-weight: 900;
+  font-size: 110px;
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  color: var(--primary, #e8dcc8);
+}
+
+.scene-photo .headline { font-size: 96px; }
+
+.scene .sub {
+  margin-top: 28px;
+  font-size: 44px;
+  line-height: 1.4;
+  color: var(--muted, #9b8f7d);
+}
+
+.scene-brand .logo {
+  width: 560px;
+  height: auto;
+  margin-bottom: 56px;
+}
+
+.scene-brand .headline { font-size: 110px; }
+
+.scene-brand .sub { text-align: center; }
+
+.scene-text .headline { text-align: center; }
+
+.stats-row {
+  display: flex;
+  gap: 180px;
+}
+
+.stat { text-align: center; }
+
+.stat .value {
+  font-family: var(--font-display, 'Noto Serif SC', serif);
+  font-weight: 900;
+  font-size: 150px;
+  line-height: 1;
+  color: var(--accent, #d9a441);
+}
+
+.stat .label {
+  margin-top: 32px;
+  font-size: 40px;
+  color: var(--primary, #e8dcc8);
+}
+
+.timeline-track {
+  position: relative;
+  width: 1440px;
+  height: 4px;
+  background: var(--accent, #d9a441);
+  margin: 220px 0 120px;
+}
+
+.timeline-nodes {
+  position: absolute;
+  top: -8px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.timeline-nodes .dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent, #d9a441);
+  margin-left: -10px;
+}
+
+.timeline-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 1440px;
+}
+
+.timeline-item { text-align: center; width: 320px; }
+
+.timeline-item .year {
+  font-family: var(--font-display, 'Noto Serif SC', serif);
+  font-weight: 900;
+  font-size: 64px;
+  color: var(--accent, #d9a441);
+}
+
+.timeline-item .event {
+  margin-top: 24px;
+  font-size: 40px;
+  line-height: 1.4;
+  color: var(--primary, #e8dcc8);
+}

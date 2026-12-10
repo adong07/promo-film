@@ -1,0 +1,1 @@
+{"dependencies":{"puppeteer-core":"^23.0.0"},"description":"通用宣传片项目：GSAP 逐帧渲染 + ffmpeg 编码","name":"promo-film-project","private":true,"scripts":{"capture":"node ../../scripts/capture.mjs --project . --frames film/frames","encode":"node ../../scripts/encode.mjs film/frames out/promo.mp4","qa":"python3 ../../scripts/qa.py out/promo.mp4 --sheet qa_sheet.jpg"},"version":"1.0.0"}

@@ -1,0 +1,1 @@
+{"audio_codec":"aac","duration":30.0,"fps":30,"frames":900,"height":1080,"note":"演示成片由 ffmpeg 兜底方案制作，见 demo/README.md","video_codec":"h264","width":1920}

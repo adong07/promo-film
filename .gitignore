@@ -1,0 +1,16 @@
+# 依赖与构建产物
+node_modules/
+package-lock.json
+
+# 渲染中间产物
+frames/
+renders/
+output/
+*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.env
+.vscode/
+.idea/
